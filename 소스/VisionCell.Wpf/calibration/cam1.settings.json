@@ -1,0 +1,67 @@
+{
+  "Host": "192.168.1.40",
+  "ControlPort": 8775,
+  "CameraPort": 8776,
+  "Gripper": {
+    "OpenUs": 1050,
+    "CloseUs": 1400
+  },
+  "Vision": {
+    "MinRadius": 45,
+    "MaxRadius": 60,
+    "RoiX": 0,
+    "RoiY": 0,
+    "RoiWidth": 0,
+    "RoiHeight": 0,
+    "CameraSetup": "작업대카메라",
+    "MatchTolerancePixels": 10,
+    "DetectWhiteGear": true,
+    "WhiteThreshold": 190,
+    "MinWhiteArea": 300,
+    "MaxWhiteArea": 50000,
+    "InterpolateCircles": false
+  },
+  "Motion": {
+    "Limits": [
+      {
+        "MinUs": 544,
+        "MaxUs": 2400,
+        "InitialUs": 1500,
+        "MaxUsPerSecond": 175
+      },
+      {
+        "MinUs": 544,
+        "MaxUs": 2400,
+        "InitialUs": 1500,
+        "MaxUsPerSecond": 175
+      },
+      {
+        "MinUs": 544,
+        "MaxUs": 2400,
+        "InitialUs": 1500,
+        "MaxUsPerSecond": 175
+      },
+      {
+        "MinUs": 544,
+        "MaxUs": 2400,
+        "InitialUs": 1500,
+        "MaxUsPerSecond": 175
+      },
+      {
+        "MinUs": 544,
+        "MaxUs": 2400,
+        "InitialUs": 1500,
+        "MaxUsPerSecond": 175
+      },
+      {
+        "MinUs": 1000,
+        "MaxUs": 2400,
+        "InitialUs": 1500,
+        "MaxUsPerSecond": 175
+      }
+    ],
+    "StepMs": 300,
+    "InitMs": 1200
+  },
+  "CalibrationSource": "http://192.168.1.40:8766/frame.jpg"
+}

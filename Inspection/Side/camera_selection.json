@@ -1,0 +1,6 @@
+{
+  "device_id": "@device:pnp:\\\\?\\usb#vid_0c45&pid_0261&mi_00#7&2b2b1b09&0&0000#{65e8773d-8f56-11d0-a3b9-00a0c9223196}\\global",
+  "camera_name": "Arducam 1080P Low Light",
+  "usb_interface": "vid_0c45&pid_0261&mi_00",
+  "automatic": true
+}

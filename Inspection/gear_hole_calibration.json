@@ -1,0 +1,36 @@
+{
+  "schema": 2,
+  "id": "5113dd4bb6fc4875843d818cb0aab31e",
+  "calibrated_at": "2026-11-20T18:14:12.886+09:00",
+  "method": "measured_normal_hole_diameter",
+  "reference_hole_diameter_mm": 4.0,
+  "reference_hole_diameter_px": 34.93,
+  "mm_per_px": 0.1145147437732608,
+  "image_width": 1280,
+  "image_height": 720,
+  "camera_context": {
+    "source": "USB camera 0 / dshow",
+    "setup": {
+      "camera": "0",
+      "backend": "dshow",
+      "sensor_mode": 1,
+      "width": 1280,
+      "height": 720
+    },
+    "scaler_crop": null,
+    "camera_usb_interface": "vid_32e6&pid_9251&mi_00"
+  },
+  "sample_count": 5,
+  "sample_hole_diameters_px": [
+    34.93,
+    34.91,
+    34.95,
+    34.95,
+    34.86
+  ],
+  "relative_spread": 0.002577,
+  "reference_frame_sequence": 2219,
+  "note": "Fixed scale. Same camera pose, focus, measurement region and gear top height required. Not an accuracy certification.",
+  "evidence_folder": "C:\\Users\\jhunm\\OneDrive\\바탕 화면\\gear-inspection-windows\\captures\\calibration\\5113dd4bb6fc4875843d818cb0aab31e",
+  "reference_manual_focus": 430
+}

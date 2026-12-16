@@ -1,0 +1,5070 @@
+{
+  "version": 5,
+  "locations": [
+    {
+      "id": "c450e334-57d9-49f2-98ab-48337e354d49",
+      "name": "기어 1",
+      "point": {
+        "x": 486,
+        "y": 48,
+        "width": 640,
+        "height": 480
+      },
+      "pickup": [
+        {
+          "name": "잡기 직전",
+          "position_us": [
+            1260,
+            1320,
+            980,
+            1640,
+            1500,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": [
+            {
+              "motors": [
+                1
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            },
+            {
+              "motors": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            }
+          ]
+        },
+        {
+          "name": "M6 닫기",
+          "position_us": [
+            1260,
+            1320,
+            1020,
+            1640,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 1000,
+          "motor_groups": []
+        }
+      ],
+      "transit": [
+        {
+          "name": "들어 올리기",
+          "position_us": [
+            1260,
+            1400,
+            1400,
+            1650,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "중간 위치",
+          "position_us": [
+            2150,
+            1400,
+            1400,
+            1650,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "useOwnTransit": true,
+      "ownDropoff": [
+        {
+          "name": "내려놓을 위치",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "M6 열기",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "draft": []
+    },
+    {
+      "id": "64b01f62-3a08-456a-9335-0d39eee36485",
+      "name": "기어 2",
+      "point": {
+        "x": 404,
+        "y": 50,
+        "width": 640,
+        "height": 480
+      },
+      "pickup": [
+        {
+          "name": "잡기 직전",
+          "position_us": [
+            1120,
+            1260,
+            1058,
+            1720,
+            1500,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": [
+            {
+              "motors": [
+                1
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            },
+            {
+              "motors": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            }
+          ]
+        },
+        {
+          "name": "M6 닫기",
+          "position_us": [
+            1120,
+            1260,
+            1058,
+            1720,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 1000,
+          "motor_groups": []
+        }
+      ],
+      "transit": [
+        {
+          "name": "들어 올리기",
+          "position_us": [
+            1120,
+            1400,
+            1400,
+            1650,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "중간 위치",
+          "position_us": [
+            2150,
+            1400,
+            1400,
+            1650,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "useOwnTransit": true,
+      "ownDropoff": [
+        {
+          "name": "내려놓을 위치",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "M6 열기",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "draft": []
+    },
+    {
+      "id": "cdb37689-a5cc-41f0-954f-20c0ccce7549",
+      "name": "기어 6",
+      "point": {
+        "x": 585,
+        "y": 117,
+        "width": 640,
+        "height": 480
+      },
+      "pickup": [
+        {
+          "name": "잡기 직전",
+          "position_us": [
+            1370,
+            1200,
+            1150,
+            1620,
+            1500,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": [
+            {
+              "motors": [
+                1
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            },
+            {
+              "motors": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            }
+          ]
+        },
+        {
+          "name": "M6 닫기",
+          "position_us": [
+            1370,
+            1200,
+            1190,
+            1620,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 1000,
+          "motor_groups": []
+        }
+      ],
+      "transit": [
+        {
+          "name": "들어 올리기",
+          "position_us": [
+            1370,
+            1400,
+            1400,
+            1650,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "중간 위치",
+          "position_us": [
+            2150,
+            1400,
+            1400,
+            1650,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "useOwnTransit": true,
+      "ownDropoff": [
+        {
+          "name": "내려놓을 위치",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "M6 열기",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "draft": []
+    },
+    {
+      "id": "9ca12532-e60c-4ba7-8ed6-17082453c10c",
+      "name": "기어 7",
+      "point": {
+        "x": 510,
+        "y": 124,
+        "width": 640,
+        "height": 480
+      },
+      "pickup": [
+        {
+          "name": "잡기 직전",
+          "position_us": [
+            1260,
+            1190,
+            1170,
+            1650,
+            1500,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": [
+            {
+              "motors": [
+                1
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            },
+            {
+              "motors": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            }
+          ]
+        },
+        {
+          "name": "M6 닫기",
+          "position_us": [
+            1260,
+            1190,
+            1210,
+            1650,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 1000,
+          "motor_groups": []
+        }
+      ],
+      "transit": [
+        {
+          "name": "들어 올리기",
+          "position_us": [
+            1260,
+            1400,
+            1400,
+            1650,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "중간 위치",
+          "position_us": [
+            2150,
+            1400,
+            1400,
+            1650,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "useOwnTransit": true,
+      "ownDropoff": [
+        {
+          "name": "내려놓을 위치",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "M6 열기",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "draft": []
+    },
+    {
+      "id": "c688584e-e726-48cd-8042-f9482f326973",
+      "name": "기어 8",
+      "point": {
+        "x": 398,
+        "y": 148,
+        "width": 640,
+        "height": 480
+      },
+      "pickup": [
+        {
+          "name": "잡기 직전",
+          "position_us": [
+            1080,
+            1220,
+            1100,
+            1590,
+            1500,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": [
+            {
+              "motors": [
+                1
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            },
+            {
+              "motors": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            }
+          ]
+        },
+        {
+          "name": "M6 닫기",
+          "position_us": [
+            1080,
+            1220,
+            1140,
+            1590,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 1000,
+          "motor_groups": []
+        }
+      ],
+      "transit": [
+        {
+          "name": "들어 올리기",
+          "position_us": [
+            1080,
+            1400,
+            1400,
+            1650,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "중간 위치",
+          "position_us": [
+            2150,
+            1400,
+            1400,
+            1650,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "useOwnTransit": true,
+      "ownDropoff": [
+        {
+          "name": "내려놓을 위치",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "M6 열기",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "draft": []
+    },
+    {
+      "id": "75ffe971-e24d-4720-ac55-1702d4141904",
+      "name": "기어 9",
+      "point": {
+        "x": 302,
+        "y": 146,
+        "width": 640,
+        "height": 480
+      },
+      "pickup": [
+        {
+          "name": "잡기 직전",
+          "position_us": [
+            920,
+            1180,
+            1160,
+            1570,
+            1500,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": [
+            {
+              "motors": [
+                1
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            },
+            {
+              "motors": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            }
+          ]
+        },
+        {
+          "name": "M6 닫기",
+          "position_us": [
+            920,
+            1180,
+            1160,
+            1570,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 1000,
+          "motor_groups": []
+        }
+      ],
+      "transit": [
+        {
+          "name": "들어 올리기",
+          "position_us": [
+            920,
+            1400,
+            1400,
+            1650,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "중간 위치",
+          "position_us": [
+            2150,
+            1400,
+            1400,
+            1650,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "useOwnTransit": true,
+      "ownDropoff": [
+        {
+          "name": "내려놓을 위치",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "M6 열기",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "draft": []
+    },
+    {
+      "id": "94e27163-9775-4e93-9088-6c1da36dda9b",
+      "name": "기어 10",
+      "point": {
+        "x": 163,
+        "y": 118,
+        "width": 640,
+        "height": 480
+      },
+      "pickup": [
+        {
+          "name": "잡기 직전",
+          "position_us": [
+            740,
+            1180,
+            1140,
+            1500,
+            1500,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": [
+            {
+              "motors": [
+                1
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            },
+            {
+              "motors": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            }
+          ]
+        },
+        {
+          "name": "M6 닫기",
+          "position_us": [
+            740,
+            1180,
+            1180,
+            1500,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 1000,
+          "motor_groups": []
+        }
+      ],
+      "transit": [
+        {
+          "name": "들어 올리기",
+          "position_us": [
+            740,
+            1400,
+            1400,
+            1550,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "중간 위치",
+          "position_us": [
+            2150,
+            1400,
+            1400,
+            1550,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "useOwnTransit": true,
+      "ownDropoff": [
+        {
+          "name": "내려놓을 위치",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "M6 열기",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "draft": []
+    },
+    {
+      "id": "5e595412-4700-44f1-bbcf-1312a25e3fb6",
+      "name": "기어 11",
+      "point": {
+        "x": 60,
+        "y": 135,
+        "width": 640,
+        "height": 480
+      },
+      "pickup": [
+        {
+          "name": "잡기 직전",
+          "position_us": [
+            640,
+            1100,
+            1220,
+            1420,
+            1500,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": [
+            {
+              "motors": [
+                1
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            },
+            {
+              "motors": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            }
+          ]
+        },
+        {
+          "name": "M6 닫기",
+          "position_us": [
+            640,
+            1100,
+            1260,
+            1420,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 1000,
+          "motor_groups": []
+        }
+      ],
+      "transit": [
+        {
+          "name": "들어 올리기",
+          "position_us": [
+            640,
+            1400,
+            1400,
+            1600,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "중간 위치",
+          "position_us": [
+            2150,
+            1400,
+            1400,
+            1600,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "useOwnTransit": true,
+      "ownDropoff": [
+        {
+          "name": "내려놓을 위치",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "M6 열기",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "draft": []
+    },
+    {
+      "id": "60c3215a-cfd5-4054-8679-c6e9643374b8",
+      "name": "기어 12",
+      "point": {
+        "x": 578,
+        "y": 219,
+        "width": 640,
+        "height": 480
+      },
+      "pickup": [
+        {
+          "name": "잡기 직전",
+          "position_us": [
+            1300,
+            1160,
+            1160,
+            1460,
+            1500,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": [
+            {
+              "motors": [
+                1
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            },
+            {
+              "motors": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            }
+          ]
+        },
+        {
+          "name": "M6 닫기",
+          "position_us": [
+            1300,
+            1160,
+            1200,
+            1460,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 1000,
+          "motor_groups": []
+        }
+      ],
+      "transit": [
+        {
+          "name": "들어 올리기",
+          "position_us": [
+            1300,
+            1400,
+            1400,
+            1650,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "중간 위치",
+          "position_us": [
+            2150,
+            1400,
+            1400,
+            1650,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "useOwnTransit": true,
+      "ownDropoff": [
+        {
+          "name": "내려놓을 위치",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "M6 열기",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "draft": []
+    },
+    {
+      "id": "f30971d2-5640-4bbc-a477-f23c86238105",
+      "name": "기어 14",
+      "point": {
+        "x": 317,
+        "y": 226,
+        "width": 640,
+        "height": 480
+      },
+      "pickup": [
+        {
+          "name": "잡기 직전",
+          "position_us": [
+            970,
+            1140,
+            1220,
+            1500,
+            1500,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": [
+            {
+              "motors": [
+                1
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            },
+            {
+              "motors": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            }
+          ]
+        },
+        {
+          "name": "M6 닫기",
+          "position_us": [
+            970,
+            1140,
+            1260,
+            1500,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 1000,
+          "motor_groups": []
+        }
+      ],
+      "transit": [
+        {
+          "name": "들어 올리기",
+          "position_us": [
+            970,
+            1400,
+            1400,
+            1600,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "중간 위치",
+          "position_us": [
+            2150,
+            1400,
+            1400,
+            1600,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "useOwnTransit": true,
+      "ownDropoff": [
+        {
+          "name": "내려놓을 위치",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "M6 열기",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "draft": []
+    },
+    {
+      "id": "84aa0d01-ad18-4661-a7aa-64ee78231321",
+      "name": "기어 15",
+      "point": {
+        "x": 177,
+        "y": 222,
+        "width": 640,
+        "height": 480
+      },
+      "pickup": [
+        {
+          "name": "잡기 직전",
+          "position_us": [
+            820,
+            1120,
+            1180,
+            1380,
+            1500,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": [
+            {
+              "motors": [
+                1
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            },
+            {
+              "motors": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            }
+          ]
+        },
+        {
+          "name": "M6 닫기",
+          "position_us": [
+            820,
+            1120,
+            1220,
+            1380,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 1000,
+          "motor_groups": []
+        }
+      ],
+      "transit": [
+        {
+          "name": "들어 올리기",
+          "position_us": [
+            820,
+            1400,
+            1400,
+            1600,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "중간 위치",
+          "position_us": [
+            2150,
+            1400,
+            1400,
+            1600,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "useOwnTransit": true,
+      "ownDropoff": [
+        {
+          "name": "내려놓을 위치",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "M6 열기",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "draft": []
+    },
+    {
+      "id": "fad7c35e-802e-4985-9c0e-a6a27dacaf7b",
+      "name": "기어 16",
+      "point": {
+        "x": 60,
+        "y": 231,
+        "width": 640,
+        "height": 480
+      },
+      "pickup": [
+        {
+          "name": "잡기 직전",
+          "position_us": [
+            720,
+            1120,
+            1130,
+            1170,
+            1500,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": [
+            {
+              "motors": [
+                1
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            },
+            {
+              "motors": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            }
+          ]
+        },
+        {
+          "name": "M6 닫기",
+          "position_us": [
+            720,
+            1120,
+            1170,
+            1170,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 1000,
+          "motor_groups": []
+        }
+      ],
+      "transit": [
+        {
+          "name": "들어 올리기",
+          "position_us": [
+            720,
+            1400,
+            1400,
+            1650,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "중간 위치",
+          "position_us": [
+            2150,
+            1400,
+            1400,
+            1650,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "useOwnTransit": true,
+      "ownDropoff": [
+        {
+          "name": "내려놓을 위치",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "M6 열기",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "draft": []
+    },
+    {
+      "id": "3066024f-c708-48ea-a2ce-06a162eda4b6",
+      "name": "기어 17",
+      "point": {
+        "x": 571,
+        "y": 328,
+        "width": 640,
+        "height": 480
+      },
+      "pickup": [
+        {
+          "name": "잡기 직전",
+          "position_us": [
+            1250,
+            1040,
+            1340,
+            1380,
+            1500,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": [
+            {
+              "motors": [
+                1
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            },
+            {
+              "motors": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            }
+          ]
+        },
+        {
+          "name": "M6 닫기",
+          "position_us": [
+            1250,
+            1040,
+            1380,
+            1380,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 1000,
+          "motor_groups": []
+        }
+      ],
+      "transit": [
+        {
+          "name": "들어 올리기",
+          "position_us": [
+            1250,
+            1400,
+            1400,
+            1650,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "중간 위치",
+          "position_us": [
+            2150,
+            1400,
+            1400,
+            1650,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "useOwnTransit": true,
+      "ownDropoff": [
+        {
+          "name": "내려놓을 위치",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "M6 열기",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "draft": []
+    },
+    {
+      "id": "7d1a9f2f-d9ba-455c-940f-38c7a0399ecb",
+      "name": "기어 21",
+      "point": {
+        "x": 75,
+        "y": 337,
+        "width": 640,
+        "height": 480
+      },
+      "pickup": [
+        {
+          "name": "잡기 직전",
+          "position_us": [
+            780,
+            980,
+            1300,
+            1250,
+            1500,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": [
+            {
+              "motors": [
+                1
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            },
+            {
+              "motors": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            }
+          ]
+        },
+        {
+          "name": "M6 닫기",
+          "position_us": [
+            780,
+            980,
+            1340,
+            1250,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 1000,
+          "motor_groups": []
+        }
+      ],
+      "transit": [
+        {
+          "name": "들어 올리기",
+          "position_us": [
+            780,
+            1400,
+            1400,
+            1650,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "중간 위치",
+          "position_us": [
+            2150,
+            1400,
+            1400,
+            1650,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "useOwnTransit": true,
+      "ownDropoff": [
+        {
+          "name": "내려놓을 위치",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "M6 열기",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "draft": []
+    },
+    {
+      "id": "c39548ca-c0cf-4296-9d98-486071d681b4",
+      "name": "기어 22",
+      "point": {
+        "x": 493,
+        "y": 417,
+        "width": 640,
+        "height": 480
+      },
+      "pickup": [
+        {
+          "name": "잡기 직전",
+          "position_us": [
+            1190,
+            1000,
+            1320,
+            1280,
+            1500,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": [
+            {
+              "motors": [
+                1
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            },
+            {
+              "motors": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            }
+          ]
+        },
+        {
+          "name": "M6 닫기",
+          "position_us": [
+            1190,
+            1000,
+            1360,
+            1280,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 1000,
+          "motor_groups": []
+        }
+      ],
+      "transit": [
+        {
+          "name": "들어 올리기",
+          "position_us": [
+            1190,
+            1400,
+            1400,
+            1650,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "중간 위치",
+          "position_us": [
+            2150,
+            1400,
+            1400,
+            1650,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "useOwnTransit": true,
+      "ownDropoff": [
+        {
+          "name": "내려놓을 위치",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "M6 열기",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "draft": []
+    },
+    {
+      "id": "720ef882-852e-4854-b4db-1dfbc1b6a242",
+      "name": "기어 23",
+      "point": {
+        "x": 389,
+        "y": 422,
+        "width": 640,
+        "height": 480
+      },
+      "pickup": [
+        {
+          "name": "잡기 직전",
+          "position_us": [
+            1080,
+            980,
+            1380,
+            1280,
+            1500,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": [
+            {
+              "motors": [
+                1
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            },
+            {
+              "motors": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            }
+          ]
+        },
+        {
+          "name": "M6 닫기",
+          "position_us": [
+            1080,
+            980,
+            1420,
+            1280,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 1000,
+          "motor_groups": []
+        }
+      ],
+      "transit": [
+        {
+          "name": "들어 올리기",
+          "position_us": [
+            1080,
+            1400,
+            1400,
+            1650,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "중간 위치",
+          "position_us": [
+            2150,
+            1400,
+            1400,
+            1650,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "useOwnTransit": true,
+      "ownDropoff": [
+        {
+          "name": "내려놓을 위치",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "M6 열기",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "draft": []
+    },
+    {
+      "id": "dac0be84-1dd6-4434-b1aa-9f3bf968a22b",
+      "name": "기어 24",
+      "point": {
+        "x": 251,
+        "y": 416,
+        "width": 640,
+        "height": 480
+      },
+      "pickup": [
+        {
+          "name": "잡기 직전",
+          "position_us": [
+            940,
+            960,
+            1400,
+            1320,
+            1500,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": [
+            {
+              "motors": [
+                1
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            },
+            {
+              "motors": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            }
+          ]
+        },
+        {
+          "name": "M6 닫기",
+          "position_us": [
+            940,
+            960,
+            1440,
+            1320,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 1000,
+          "motor_groups": []
+        }
+      ],
+      "transit": [
+        {
+          "name": "들어 올리기",
+          "position_us": [
+            940,
+            1400,
+            1400,
+            1650,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "중간 위치",
+          "position_us": [
+            2150,
+            1400,
+            1400,
+            1650,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "useOwnTransit": true,
+      "ownDropoff": [
+        {
+          "name": "내려놓을 위치",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "M6 열기",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "draft": []
+    },
+    {
+      "id": "49673c3d-1660-47d7-bcdd-3513c325bbbe",
+      "name": "기어 25",
+      "point": {
+        "x": 147,
+        "y": 422,
+        "width": 640,
+        "height": 480
+      },
+      "pickup": [
+        {
+          "name": "잡기 직전",
+          "position_us": [
+            880,
+            960,
+            1340,
+            1120,
+            1500,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": [
+            {
+              "motors": [
+                1
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            },
+            {
+              "motors": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            }
+          ]
+        },
+        {
+          "name": "M6 닫기",
+          "position_us": [
+            880,
+            960,
+            1380,
+            1120,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 1000,
+          "motor_groups": []
+        }
+      ],
+      "transit": [
+        {
+          "name": "들어 올리기",
+          "position_us": [
+            880,
+            1400,
+            1400,
+            1650,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "중간 위치",
+          "position_us": [
+            2150,
+            1400,
+            1400,
+            1650,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "useOwnTransit": true,
+      "ownDropoff": [
+        {
+          "name": "내려놓을 위치",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "M6 열기",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "draft": []
+    },
+    {
+      "id": "e9ac8d66-125e-4e1c-bc4c-211f854961c8",
+      "name": "기어 26",
+      "point": {
+        "x": 431,
+        "y": 275,
+        "width": 640,
+        "height": 480
+      },
+      "pickup": [
+        {
+          "name": "잡기 직전",
+          "position_us": [
+            1132,
+            1098,
+            1259,
+            1486,
+            1500,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": [
+            {
+              "motors": [
+                1
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            },
+            {
+              "motors": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            }
+          ]
+        },
+        {
+          "name": "M6 닫기",
+          "position_us": [
+            1132,
+            1098,
+            1299,
+            1486,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 1000,
+          "motor_groups": []
+        }
+      ],
+      "transit": [
+        {
+          "name": "들어 올리기",
+          "position_us": [
+            1132,
+            1400,
+            1400,
+            1621,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "중간 위치",
+          "position_us": [
+            2150,
+            1400,
+            1400,
+            1621,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "useOwnTransit": true,
+      "ownDropoff": [
+        {
+          "name": "내려놓을 위치",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "M6 열기",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "draft": []
+    },
+    {
+      "id": "63f36efd-9e80-4e2b-a9b0-1260193cd0cc",
+      "name": "기어 27",
+      "point": {
+        "x": 319,
+        "y": 368,
+        "width": 640,
+        "height": 480
+      },
+      "pickup": [
+        {
+          "name": "잡기 직전",
+          "position_us": [
+            1027,
+            1010,
+            1350,
+            1362,
+            1500,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": [
+            {
+              "motors": [
+                1
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            },
+            {
+              "motors": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            }
+          ]
+        },
+        {
+          "name": "M6 닫기",
+          "position_us": [
+            1027,
+            1010,
+            1390,
+            1362,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 1000,
+          "motor_groups": []
+        }
+      ],
+      "transit": [
+        {
+          "name": "들어 올리기",
+          "position_us": [
+            1027,
+            1400,
+            1400,
+            1650,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "중간 위치",
+          "position_us": [
+            2150,
+            1400,
+            1400,
+            1650,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "useOwnTransit": true,
+      "ownDropoff": [
+        {
+          "name": "내려놓을 위치",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "M6 열기",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "draft": []
+    },
+    {
+      "id": "2918400e-a030-4ac4-a0ab-b31ccd35f173",
+      "name": "기어 28",
+      "point": {
+        "x": 508,
+        "y": 341,
+        "width": 640,
+        "height": 480
+      },
+      "pickup": [
+        {
+          "name": "잡기 직전",
+          "position_us": [
+            1218,
+            1035,
+            1362,
+            1415,
+            1500,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": [
+            {
+              "motors": [
+                1
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            },
+            {
+              "motors": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            }
+          ]
+        },
+        {
+          "name": "M6 닫기",
+          "position_us": [
+            1218,
+            1035,
+            1402,
+            1415,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 1000,
+          "motor_groups": []
+        }
+      ],
+      "transit": [
+        {
+          "name": "들어 올리기",
+          "position_us": [
+            1218,
+            1400,
+            1400,
+            1650,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "중간 위치",
+          "position_us": [
+            2150,
+            1400,
+            1400,
+            1650,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "useOwnTransit": true,
+      "ownDropoff": [
+        {
+          "name": "내려놓을 위치",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "M6 열기",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "draft": []
+    },
+    {
+      "id": "bd8f06d5-0bc8-4336-b832-f85bd2647292",
+      "name": "기어 29",
+      "point": {
+        "x": 214,
+        "y": 336,
+        "width": 640,
+        "height": 480
+      },
+      "pickup": [
+        {
+          "name": "잡기 직전",
+          "position_us": [
+            906,
+            1036,
+            1293,
+            1306,
+            1500,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": [
+            {
+              "motors": [
+                1
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            },
+            {
+              "motors": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            }
+          ]
+        },
+        {
+          "name": "M6 닫기",
+          "position_us": [
+            906,
+            1036,
+            1333,
+            1306,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 1000,
+          "motor_groups": []
+        }
+      ],
+      "transit": [
+        {
+          "name": "들어 올리기",
+          "position_us": [
+            906,
+            1400,
+            1400,
+            1650,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "중간 위치",
+          "position_us": [
+            2150,
+            1400,
+            1400,
+            1650,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "useOwnTransit": true,
+      "ownDropoff": [
+        {
+          "name": "내려놓을 위치",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "M6 열기",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "draft": []
+    },
+    {
+      "id": "6464d9f1-3593-4da7-9ca0-ef74f7abaeed",
+      "name": "기어 30",
+      "point": {
+        "x": 266,
+        "y": 280,
+        "width": 640,
+        "height": 480
+      },
+      "pickup": [
+        {
+          "name": "잡기 직전",
+          "position_us": [
+            953,
+            1089,
+            1235,
+            1393,
+            1500,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": [
+            {
+              "motors": [
+                1
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            },
+            {
+              "motors": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            }
+          ]
+        },
+        {
+          "name": "M6 닫기",
+          "position_us": [
+            953,
+            1089,
+            1235,
+            1393,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 1000,
+          "motor_groups": []
+        }
+      ],
+      "transit": [
+        {
+          "name": "들어 올리기",
+          "position_us": [
+            953,
+            1400,
+            1400,
+            1625,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "중간 위치",
+          "position_us": [
+            2150,
+            1400,
+            1400,
+            1625,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "useOwnTransit": true,
+      "ownDropoff": [
+        {
+          "name": "내려놓을 위치",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "M6 열기",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "draft": []
+    },
+    {
+      "id": "d6ca6202-f02b-4117-a4c3-081cf1a3285e",
+      "name": "기어 31",
+      "point": {
+        "x": 120,
+        "y": 192,
+        "width": 640,
+        "height": 480
+      },
+      "pickup": [
+        {
+          "name": "잡기 직전",
+          "position_us": [
+            743,
+            1113,
+            1188,
+            1417,
+            1500,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": [
+            {
+              "motors": [
+                1
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            },
+            {
+              "motors": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            }
+          ]
+        },
+        {
+          "name": "M6 닫기",
+          "position_us": [
+            743,
+            1113,
+            1228,
+            1417,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 1000,
+          "motor_groups": []
+        }
+      ],
+      "transit": [
+        {
+          "name": "들어 올리기",
+          "position_us": [
+            743,
+            1400,
+            1400,
+            1606,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "중간 위치",
+          "position_us": [
+            2150,
+            1400,
+            1400,
+            1606,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "useOwnTransit": true,
+      "ownDropoff": [
+        {
+          "name": "내려놓을 위치",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "M6 열기",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "draft": []
+    },
+    {
+      "id": "37643316-818f-42a3-a907-fcb912afb818",
+      "name": "기어 32",
+      "point": {
+        "x": 138,
+        "y": 289,
+        "width": 640,
+        "height": 480
+      },
+      "pickup": [
+        {
+          "name": "잡기 직전",
+          "position_us": [
+            813,
+            1049,
+            1247,
+            1309,
+            1500,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": [
+            {
+              "motors": [
+                1
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            },
+            {
+              "motors": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            }
+          ]
+        },
+        {
+          "name": "M6 닫기",
+          "position_us": [
+            813,
+            1049,
+            1287,
+            1309,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 1000,
+          "motor_groups": []
+        }
+      ],
+      "transit": [
+        {
+          "name": "들어 올리기",
+          "position_us": [
+            813,
+            1400,
+            1400,
+            1630,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "중간 위치",
+          "position_us": [
+            2150,
+            1400,
+            1400,
+            1630,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "useOwnTransit": true,
+      "ownDropoff": [
+        {
+          "name": "내려놓을 위치",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "M6 열기",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "draft": []
+    },
+    {
+      "id": "0059bda2-4fd4-4c5d-a9de-934ac145c4ab",
+      "name": "기어 33",
+      "point": {
+        "x": 433,
+        "y": 350,
+        "width": 640,
+        "height": 480
+      },
+      "pickup": [
+        {
+          "name": "잡기 직전",
+          "position_us": [
+            1134,
+            1027,
+            1368,
+            1410,
+            1500,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": [
+            {
+              "motors": [
+                1
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            },
+            {
+              "motors": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            }
+          ]
+        },
+        {
+          "name": "M6 닫기",
+          "position_us": [
+            1134,
+            1027,
+            1408,
+            1410,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 1000,
+          "motor_groups": []
+        }
+      ],
+      "transit": [
+        {
+          "name": "들어 올리기",
+          "position_us": [
+            1134,
+            1400,
+            1400,
+            1650,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "중간 위치",
+          "position_us": [
+            2150,
+            1400,
+            1400,
+            1650,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "useOwnTransit": true,
+      "ownDropoff": [
+        {
+          "name": "내려놓을 위치",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "M6 열기",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "draft": []
+    },
+    {
+      "id": "a07e6bf3-b310-4463-8b7c-0275ef8a7589",
+      "name": "기어 34",
+      "point": {
+        "x": 219,
+        "y": 159,
+        "width": 640,
+        "height": 480
+      },
+      "pickup": [
+        {
+          "name": "잡기 직전",
+          "position_us": [
+            831,
+            1162,
+            1137,
+            1502,
+            1500,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": [
+            {
+              "motors": [
+                1
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            },
+            {
+              "motors": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            }
+          ]
+        },
+        {
+          "name": "M6 닫기",
+          "position_us": [
+            831,
+            1162,
+            1137,
+            1502,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 1000,
+          "motor_groups": []
+        }
+      ],
+      "transit": [
+        {
+          "name": "들어 올리기",
+          "position_us": [
+            831,
+            1400,
+            1400,
+            1602,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "중간 위치",
+          "position_us": [
+            2150,
+            1400,
+            1400,
+            1602,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "useOwnTransit": true,
+      "ownDropoff": [
+        {
+          "name": "내려놓을 위치",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "M6 열기",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "draft": []
+    },
+    {
+      "id": "d689883b-70c0-43ca-b914-d1a0f52bc801",
+      "name": "기어 35",
+      "point": {
+        "x": 550,
+        "y": 272,
+        "width": 640,
+        "height": 480
+      },
+      "pickup": [
+        {
+          "name": "잡기 직전",
+          "position_us": [
+            1271,
+            1101,
+            1251,
+            1502,
+            1500,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": [
+            {
+              "motors": [
+                1
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            },
+            {
+              "motors": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            }
+          ]
+        },
+        {
+          "name": "M6 닫기",
+          "position_us": [
+            1271,
+            1101,
+            1291,
+            1502,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 1000,
+          "motor_groups": []
+        }
+      ],
+      "transit": [
+        {
+          "name": "들어 올리기",
+          "position_us": [
+            1271,
+            1400,
+            1400,
+            1639,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "중간 위치",
+          "position_us": [
+            2150,
+            1400,
+            1400,
+            1639,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "useOwnTransit": true,
+      "ownDropoff": [
+        {
+          "name": "내려놓을 위치",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "M6 열기",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "draft": []
+    },
+    {
+      "id": "35001632-9a63-4731-84bc-a031c9e155b3",
+      "name": "기어 36",
+      "point": {
+        "x": 299,
+        "y": 85,
+        "width": 640,
+        "height": 480
+      },
+      "pickup": [
+        {
+          "name": "잡기 직전",
+          "position_us": [
+            905,
+            1190,
+            1152,
+            1707,
+            1500,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": [
+            {
+              "motors": [
+                1
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            },
+            {
+              "motors": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            }
+          ]
+        },
+        {
+          "name": "M6 닫기",
+          "position_us": [
+            905,
+            1190,
+            1192,
+            1707,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 1000,
+          "motor_groups": []
+        }
+      ],
+      "transit": [
+        {
+          "name": "들어 올리기",
+          "position_us": [
+            905,
+            1400,
+            1400,
+            1650,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "중간 위치",
+          "position_us": [
+            2150,
+            1400,
+            1400,
+            1650,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "useOwnTransit": true,
+      "ownDropoff": [
+        {
+          "name": "내려놓을 위치",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "M6 열기",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "draft": []
+    },
+    {
+      "id": "d136db98-63e9-4336-8ecc-b20bc61891c8",
+      "name": "기어 18",
+      "point": {
+        "x": 451,
+        "y": 215,
+        "width": 640,
+        "height": 480
+      },
+      "pickup": [
+        {
+          "name": "잡기 직전",
+          "position_us": [
+            1165,
+            1140,
+            1214,
+            1567,
+            1500,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": [
+            {
+              "motors": [
+                1
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            },
+            {
+              "motors": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            }
+          ]
+        },
+        {
+          "name": "M6 닫기",
+          "position_us": [
+            1165,
+            1140,
+            1254,
+            1567,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 1000,
+          "motor_groups": []
+        }
+      ],
+      "transit": [
+        {
+          "name": "들어 올리기",
+          "position_us": [
+            1165,
+            1400,
+            1400,
+            1633,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "중간 위치",
+          "position_us": [
+            2150,
+            1400,
+            1400,
+            1633,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "useOwnTransit": true,
+      "ownDropoff": [
+        {
+          "name": "내려놓을 위치",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "M6 열기",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "draft": []
+    },
+    {
+      "id": "7166cf55-bfcd-414d-84cc-c859a9dc9b50",
+      "name": "기어 19",
+      "point": {
+        "x": 139,
+        "y": 366,
+        "width": 640,
+        "height": 480
+      },
+      "pickup": [
+        {
+          "name": "잡기 직전",
+          "position_us": [
+            848,
+            995,
+            1302,
+            1220,
+            1500,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": [
+            {
+              "motors": [
+                1
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            },
+            {
+              "motors": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            }
+          ]
+        },
+        {
+          "name": "M6 닫기",
+          "position_us": [
+            848,
+            995,
+            1342,
+            1220,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 1000,
+          "motor_groups": []
+        }
+      ],
+      "transit": [
+        {
+          "name": "들어 올리기",
+          "position_us": [
+            848,
+            1400,
+            1400,
+            1642,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "중간 위치",
+          "position_us": [
+            2150,
+            1400,
+            1400,
+            1642,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "useOwnTransit": true,
+      "ownDropoff": [
+        {
+          "name": "내려놓을 위치",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "M6 열기",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "draft": []
+    },
+    {
+      "id": "bafc9d69-22a3-47f7-9189-099201d335ce",
+      "name": "기어 20",
+      "point": {
+        "x": 200,
+        "y": 57,
+        "width": 640,
+        "height": 480
+      },
+      "pickup": [
+        {
+          "name": "잡기 직전",
+          "position_us": [
+            732,
+            1214,
+            1094,
+            1593,
+            1500,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": [
+            {
+              "motors": [
+                1
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            },
+            {
+              "motors": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            }
+          ]
+        },
+        {
+          "name": "M6 닫기",
+          "position_us": [
+            732,
+            1214,
+            1134,
+            1593,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 1000,
+          "motor_groups": []
+        }
+      ],
+      "transit": [
+        {
+          "name": "들어 올리기",
+          "position_us": [
+            732,
+            1400,
+            1400,
+            1639,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "중간 위치",
+          "position_us": [
+            2150,
+            1400,
+            1400,
+            1639,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "useOwnTransit": true,
+      "ownDropoff": [
+        {
+          "name": "내려놓을 위치",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "M6 열기",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "draft": []
+    },
+    {
+      "id": "8ba36adf-5221-4319-a189-a8a32d186476",
+      "name": "기어 37",
+      "point": {
+        "x": 152,
+        "y": 68,
+        "width": 640,
+        "height": 480
+      },
+      "pickup": [
+        {
+          "name": "잡기 직전",
+          "position_us": [
+            679,
+            1190,
+            1114,
+            1556,
+            1500,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": [
+            {
+              "motors": [
+                1
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            },
+            {
+              "motors": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            }
+          ]
+        },
+        {
+          "name": "M6 닫기",
+          "position_us": [
+            679,
+            1190,
+            1114,
+            1556,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 1000,
+          "motor_groups": []
+        }
+      ],
+      "transit": [
+        {
+          "name": "들어 올리기",
+          "position_us": [
+            679,
+            1400,
+            1400,
+            1636,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "중간 위치",
+          "position_us": [
+            2150,
+            1400,
+            1400,
+            1636,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "useOwnTransit": true,
+      "ownDropoff": [
+        {
+          "name": "내려놓을 위치",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "M6 열기",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "draft": []
+    },
+    {
+      "id": "34677a71-38a5-4b14-853b-b00efc966adc",
+      "name": "기어 38",
+      "point": {
+        "x": 323,
+        "y": 62,
+        "width": 640,
+        "height": 480
+      },
+      "pickup": [
+        {
+          "name": "잡기 직전",
+          "position_us": [
+            943,
+            1181,
+            1163,
+            1753,
+            1500,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": [
+            {
+              "motors": [
+                1
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            },
+            {
+              "motors": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            }
+          ]
+        },
+        {
+          "name": "M6 닫기",
+          "position_us": [
+            943,
+            1181,
+            1203,
+            1753,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 1000,
+          "motor_groups": []
+        }
+      ],
+      "transit": [
+        {
+          "name": "들어 올리기",
+          "position_us": [
+            943,
+            1400,
+            1400,
+            1650,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "중간 위치",
+          "position_us": [
+            2150,
+            1400,
+            1400,
+            1650,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "useOwnTransit": true,
+      "ownDropoff": [
+        {
+          "name": "내려놓을 위치",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "M6 열기",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "draft": []
+    },
+    {
+      "id": "df889453-aece-4142-9d8e-7cacd0e99ca4",
+      "name": "기어 39",
+      "point": {
+        "x": 227,
+        "y": 104,
+        "width": 640,
+        "height": 480
+      },
+      "pickup": [
+        {
+          "name": "잡기 직전",
+          "position_us": [
+            801,
+            1195,
+            1109,
+            1575,
+            1500,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": [
+            {
+              "motors": [
+                1
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            },
+            {
+              "motors": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            }
+          ]
+        },
+        {
+          "name": "M6 닫기",
+          "position_us": [
+            801,
+            1195,
+            1109,
+            1575,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 1000,
+          "motor_groups": []
+        }
+      ],
+      "transit": [
+        {
+          "name": "들어 올리기",
+          "position_us": [
+            801,
+            1400,
+            1400,
+            1625,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "중간 위치",
+          "position_us": [
+            2150,
+            1400,
+            1400,
+            1625,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "useOwnTransit": true,
+      "ownDropoff": [
+        {
+          "name": "내려놓을 위치",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "M6 열기",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "draft": []
+    },
+    {
+      "id": "f446dcaf-b01a-451f-998d-887e51288428",
+      "name": "기어 3",
+      "point": {
+        "x": 255,
+        "y": 63,
+        "width": 640,
+        "height": 480
+      },
+      "pickup": [
+        {
+          "name": "잡기 직전",
+          "position_us": [
+            830,
+            1320,
+            970,
+            1540,
+            1500,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "M6 닫기",
+          "position_us": [
+            830,
+            1320,
+            970,
+            1540,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "transit": [
+        {
+          "name": "들어 올리기",
+          "position_us": [
+            830,
+            1400,
+            1450,
+            1600,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "중간 위치",
+          "position_us": [
+            2080,
+            1400,
+            1450,
+            1600,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "useOwnTransit": true,
+      "ownDropoff": [
+        {
+          "name": "내려놓을 위치",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "M6 열기",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "draft": []
+    },
+    {
+      "id": "718e937f-bf86-48e3-a28f-f69b49a5493e",
+      "name": "기어 4",
+      "point": {
+        "x": 357,
+        "y": 279,
+        "width": 640,
+        "height": 480
+      },
+      "pickup": [
+        {
+          "name": "잡기 직전",
+          "position_us": [
+            1041,
+            1092,
+            1266,
+            1490,
+            1500,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": [
+            {
+              "motors": [
+                1
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            },
+            {
+              "motors": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            }
+          ]
+        },
+        {
+          "name": "M6 닫기",
+          "position_us": [
+            1041,
+            1092,
+            1306,
+            1490,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 1000,
+          "motor_groups": []
+        }
+      ],
+      "transit": [
+        {
+          "name": "들어 올리기",
+          "position_us": [
+            1041,
+            1400,
+            1400,
+            1620,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "중간 위치",
+          "position_us": [
+            2150,
+            1400,
+            1400,
+            1620,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "useOwnTransit": true,
+      "ownDropoff": [
+        {
+          "name": "내려놓을 위치",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "M6 열기",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "draft": []
+    },
+    {
+      "id": "3d44b4e9-94c4-4eb0-8a70-ac5d22c07522",
+      "name": "기어 5",
+      "point": {
+        "x": 368,
+        "y": 337,
+        "width": 640,
+        "height": 480
+      },
+      "pickup": [
+        {
+          "name": "잡기 직전",
+          "position_us": [
+            1073,
+            1039,
+            1324,
+            1436,
+            1500,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": [
+            {
+              "motors": [
+                1
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            },
+            {
+              "motors": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            }
+          ]
+        },
+        {
+          "name": "M6 닫기",
+          "position_us": [
+            1073,
+            1039,
+            1364,
+            1436,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 1000,
+          "motor_groups": []
+        }
+      ],
+      "transit": [
+        {
+          "name": "들어 올리기",
+          "position_us": [
+            1073,
+            1400,
+            1400,
+            1641,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "중간 위치",
+          "position_us": [
+            2150,
+            1400,
+            1400,
+            1641,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "useOwnTransit": true,
+      "ownDropoff": [
+        {
+          "name": "내려놓을 위치",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "M6 열기",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "draft": []
+    },
+    {
+      "id": "c96d7935-e9b8-4591-95e1-627980b8b2fc",
+      "name": "기어 40",
+      "point": {
+        "x": 375,
+        "y": 95,
+        "width": 640,
+        "height": 480
+      },
+      "pickup": [
+        {
+          "name": "잡기 직전",
+          "position_us": [
+            1058,
+            1230,
+            1076,
+            1678,
+            1500,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": [
+            {
+              "motors": [
+                1
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            },
+            {
+              "motors": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            }
+          ]
+        },
+        {
+          "name": "M6 닫기",
+          "position_us": [
+            1058,
+            1230,
+            1076,
+            1678,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 1000,
+          "motor_groups": []
+        }
+      ],
+      "transit": [
+        {
+          "name": "들어 올리기",
+          "position_us": [
+            1058,
+            1400,
+            1400,
+            1650,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "중간 위치",
+          "position_us": [
+            2150,
+            1400,
+            1400,
+            1650,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "useOwnTransit": true,
+      "ownDropoff": [
+        {
+          "name": "내려놓을 위치",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "M6 열기",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "draft": []
+    },
+    {
+      "id": "adff6e31-6a0b-49a3-bb47-e10724add429",
+      "name": "기어 13",
+      "point": {
+        "x": 456,
+        "y": 118,
+        "width": 640,
+        "height": 480
+      },
+      "pickup": [
+        {
+          "name": "잡기 직전",
+          "position_us": [
+            1182,
+            1231,
+            1098,
+            1632,
+            1500,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": [
+            {
+              "motors": [
+                1
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            },
+            {
+              "motors": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            }
+          ]
+        },
+        {
+          "name": "M6 닫기",
+          "position_us": [
+            1182,
+            1231,
+            1098,
+            1632,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 1000,
+          "motor_groups": []
+        }
+      ],
+      "transit": [
+        {
+          "name": "들어 올리기",
+          "position_us": [
+            1182,
+            1400,
+            1400,
+            1650,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "중간 위치",
+          "position_us": [
+            2150,
+            1400,
+            1400,
+            1650,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "useOwnTransit": true,
+      "ownDropoff": [
+        {
+          "name": "내려놓을 위치",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "M6 열기",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "draft": []
+    },
+    {
+      "id": "a034e2bc-becb-42f0-a31b-f39c3fac759a",
+      "name": "기어 41",
+      "point": {
+        "x": 390,
+        "y": 213,
+        "width": 640,
+        "height": 480
+      },
+      "pickup": [
+        {
+          "name": "잡기 직전",
+          "position_us": [
+            1075,
+            1148,
+            1185,
+            1541,
+            1500,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": [
+            {
+              "motors": [
+                1
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            },
+            {
+              "motors": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            }
+          ]
+        },
+        {
+          "name": "M6 닫기",
+          "position_us": [
+            1075,
+            1148,
+            1185,
+            1541,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 1000,
+          "motor_groups": []
+        }
+      ],
+      "transit": [
+        {
+          "name": "들어 올리기",
+          "position_us": [
+            1075,
+            1400,
+            1400,
+            1621,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "중간 위치",
+          "position_us": [
+            2150,
+            1400,
+            1400,
+            1621,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "useOwnTransit": true,
+      "ownDropoff": [
+        {
+          "name": "내려놓을 위치",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "M6 열기",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "draft": []
+    },
+    {
+      "id": "1654bb82-7ecf-4378-8a41-20d95db6b86e",
+      "name": "기어 42",
+      "point": {
+        "x": 501,
+        "y": 205,
+        "width": 640,
+        "height": 480
+      },
+      "pickup": [
+        {
+          "name": "잡기 직전",
+          "position_us": [
+            1222,
+            1153,
+            1190,
+            1561,
+            1500,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": [
+            {
+              "motors": [
+                1
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            },
+            {
+              "motors": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "move_ms": 200,
+              "wait_ms": 0
+            }
+          ]
+        },
+        {
+          "name": "M6 닫기",
+          "position_us": [
+            1222,
+            1153,
+            1190,
+            1561,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 1000,
+          "motor_groups": []
+        }
+      ],
+      "transit": [
+        {
+          "name": "들어 올리기",
+          "position_us": [
+            1222,
+            1400,
+            1400,
+            1641,
+            1500,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "중간 위치",
+          "position_us": [
+            2150,
+            1400,
+            1400,
+            1641,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "useOwnTransit": true,
+      "ownDropoff": [
+        {
+          "name": "내려놓을 위치",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1520
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        },
+        {
+          "name": "M6 열기",
+          "position_us": [
+            2080,
+            1320,
+            1060,
+            1570,
+            550,
+            1050
+          ],
+          "move_ms": 1200,
+          "wait_ms": 0,
+          "motor_groups": []
+        }
+      ],
+      "draft": []
+    }
+  ],
+  "dropoff": [],
+  "transit": []
+}

@@ -1,0 +1,162 @@
+{
+  "camera": 2,
+  "camera_name": "Arducam 1080P Low Light",
+  "width": 1280,
+  "height": 720,
+  "roi": [
+    433,
+    197,
+    604,
+    184
+  ],
+  "baseline_y": 369,
+  "track_belt_reference": true,
+  "calib": [
+    [
+      105.4186143875122,
+      8.0
+    ],
+    [
+      156.22525787353516,
+      10.0
+    ],
+    [
+      124.56829452514648,
+      8.0
+    ],
+    [
+      129.3845386505127,
+      10.0
+    ],
+    [
+      59.67700958251953,
+      4.0
+    ],
+    [
+      133.70389366149902,
+      10.0
+    ]
+  ],
+  "classes": {
+    "thin": 4.0,
+    "normal": 8.0,
+    "thick": 10.0
+  },
+  "margin": 0.3,
+  "upper_boundary_mm": 9.25,
+  "upper_unsure_width_mm": 0.3,
+  "edge_thickness": {
+    "calibration": [
+      [
+        52.0,
+        4.0
+      ],
+      [
+        102.0,
+        8.0
+      ],
+      [
+        125.0,
+        10.0
+      ]
+    ],
+    "lower_limit_mm": 6.6,
+    "upper_limit_mm": 9.0
+  },
+  "smooth_n": 15,
+  "exposure": -8.0,
+  "white_balance": 4600,
+  "frame_diagnostics": true,
+  "camera_controls": {
+    "device_id": "@device:pnp:\\\\?\\usb#vid_0c45&pid_0261&mi_00#7&2b2b1b09&0&0000#{65e8773d-8f56-11d0-a3b9-00a0c9223196}\\global",
+    "usb_interface": "vid_0c45&pid_0261&mi_00",
+    "values": {
+      "exposure": {
+        "value": -8,
+        "mode": 2
+      },
+      "gain": {
+        "value": 0,
+        "mode": 2
+      },
+      "brightness": {
+        "value": 0,
+        "mode": 2
+      },
+      "white_balance": {
+        "value": 4600,
+        "mode": 2
+      },
+      "contrast": {
+        "value": 32,
+        "mode": 2
+      },
+      "hue": {
+        "value": 0,
+        "mode": 2
+      },
+      "saturation": {
+        "value": 64,
+        "mode": 2
+      },
+      "sharpness": {
+        "value": 2,
+        "mode": 2
+      },
+      "gamma": {
+        "value": 100,
+        "mode": 2
+      },
+      "backlight_compensation": {
+        "value": 1,
+        "mode": 2
+      }
+    }
+  },
+  "camera_controls_30fps": {
+    "device_id": "@device:pnp:\\\\?\\usb#vid_0c45&pid_0261&mi_00#7&2b2b1b09&0&0000#{65e8773d-8f56-11d0-a3b9-00a0c9223196}\\global",
+    "usb_interface": "vid_0c45&pid_0261&mi_00",
+    "values": {
+      "exposure": {
+        "value": -11,
+        "mode": 2
+      },
+      "gain": {
+        "value": 0,
+        "mode": 2
+      },
+      "brightness": {
+        "value": 0,
+        "mode": 2
+      },
+      "white_balance": {
+        "value": 4600,
+        "mode": 2
+      },
+      "contrast": {
+        "value": 32,
+        "mode": 2
+      },
+      "hue": {
+        "value": 0,
+        "mode": 2
+      },
+      "saturation": {
+        "value": 64,
+        "mode": 2
+      },
+      "sharpness": {
+        "value": 2,
+        "mode": 2
+      },
+      "gamma": {
+        "value": 100,
+        "mode": 2
+      },
+      "backlight_compensation": {
+        "value": 1,
+        "mode": 2
+      }
+    }
+  }
+}

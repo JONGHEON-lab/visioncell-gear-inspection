@@ -1,0 +1,9 @@
+bin/
+obj/
+.vs/
+*.user
+__pycache__/
+*.pyc
+Windows-x64_CAM3_ServerEvents/
+*.pptx
+*.mp4

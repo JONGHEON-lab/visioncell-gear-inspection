@@ -1,0 +1,47 @@
+{
+  "schema": 2,
+  "camera": "0",
+  "backend": "dshow",
+  "width": 1280,
+  "height": 720,
+  "fps": 30.0,
+  "color_reference": "color_reference.png",
+  "configured_at": "2026-11-27T14:10:34.063+09:00",
+  "device_id": "@device:pnp:\\\\?\\usb#vid_32e6&pid_9251&mi_00#6&1f971eeb&0&0000#{65e8773d-8f56-11d0-a3b9-00a0c9223196}\\global",
+  "camera_controls": {
+    "device_id": "@device:pnp:\\\\?\\usb#vid_32e6&pid_9251&mi_00#6&1f971eeb&0&0000#{65e8773d-8f56-11d0-a3b9-00a0c9223196}\\global",
+    "values": {
+      "focus": {
+        "value": 430,
+        "mode": 2
+      },
+      "exposure": {
+        "value": -7,
+        "mode": 2
+      },
+      "gain": {
+        "value": 28,
+        "mode": 2
+      },
+      "brightness": {
+        "value": -33,
+        "mode": 2
+      },
+      "white_balance": {
+        "value": 5011,
+        "mode": 2
+      }
+    }
+  },
+  "camera_usb_interface": "vid_32e6&pid_9251&mi_00",
+  "inspection_roi": {
+    "width": 1280,
+    "height": 720,
+    "rect": [
+      283,
+      103,
+      701,
+      437
+    ]
+  }
+}
