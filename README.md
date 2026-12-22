@@ -6,6 +6,12 @@
 - 기간: 2026.11.09 ~ 2026.12.17
 - 기술: C# / WPF (.NET 8), OpenCvSharp4, Python, Raspberry Pi 5, Arduino Uno·Mega, ESP 기반 AGV, Wi-Fi·HTTP·TCP·USB 시리얼 통신, Ollama(Qwen3 4B) AI 도우미
 
+## 시연영상
+
+[![시연영상 보기](https://img.youtube.com/vi/NdTe2JOzWw4/hqdefault.jpg)](https://youtu.be/NdTe2JOzWw4)
+
+▶ [YouTube에서 시연영상 보기](https://youtu.be/NdTe2JOzWw4)
+
 ## 내 담당 (노종헌) — CAM2 검사부
 
 | 담당 | 내용 | 주요 파일 |
